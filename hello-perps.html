@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* Maroon background, text centered on the screen */
+    body { 
+        background: maroon;
+        margin: 0;
+        height: 100vh; 
+        display: grid; 
+        place-items: center;
+    }
+
+    /* Large yellow text */
+    h1 { 
+        color: yellow; 
+        font-size: 6rem;
+    }
+
+    /* Small yellow text */
+    h2 { 
+        color: yellow;
+        font-size: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <!-- These stay empty. JavaScript will fill them in -->
+    <h1 id="line1"></h1>
+    <h2 id="line2"></h2>
+  </div>
+
+  <script>
+    // Put the text into the heading
+        document.getElementById("line1").textContent = "Hello, Perps!";
+
+    // Put the text under the heading 
+        document.getElementById("line2").textContent = "Merry Christmas and Happy New Year!";
+  </script>
+</body>
+</html>
